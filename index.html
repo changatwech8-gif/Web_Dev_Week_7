@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise Budget App</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>Welcome to SpendWise</h1>
+    <p>Manage your budget and expenses easily.</p>
+
+    <h2>Set Your Budget</h2>
+    <input type="number" id="budget" placeholder="Enter your budget">
+    <button id="setBudget">Set Budget</button>
+
+    <h2>Add an Expense</h2>
+    <form id="expenseForm">
+        <input type="text" id="expenseName" placeholder="Expense name" required>
+
+        <input type="number" id="expenseAmount" placeholder="Amount" min="0.01" step="0.01" required>
+
+        <button type="submit">Add Expense</button>
+    </form>
+
+    <h2>My Dashboard</h2>
+
+    <p>My Budget: KSh <span id="showBudget">0</span></p>
+
+    <p>Total Expenses: KSh <span id="totalExpenses">0</span></p>
+
+    <p>Remaining Balance: KSh <span id="balance">0</span></p>
+
+    <h3>Expense List</h3>
+    <ul id="expenseList"></ul>
+
+    <h3 id="message">Please set your budget.</h3>
+
+</body>
+</html>
